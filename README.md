@@ -1,6 +1,12 @@
 # download-stats
 
-Download stats for FrightWorks releases, per file and per version.
+> **Moved.** The collector now lives in [FrightWorks-site](https://github.com/FrightWorks/FrightWorks-site/tree/main/stats)
+> under `stats/`, next to the page that shows its numbers. This repo is kept for its history: `data/` holds the
+> snapshots GitHub Actions collected from 2026-11-12 to 2026-11-27. Nothing reads this repo any more; change the
+> collector or the asset rules in FrightWorks-site.
+
+Download stats for FrightWorks releases, per file and per version. The rest of this page describes the repo as it
+was when it moved.
 
 Live page: https://frightworks.dev/stats/. It loads https://frightworks.dev/stats.json, which the FrightWorks web
 server regenerates from GitHub every 5 minutes with this repo's `dashboard.py`.
